@@ -1,101 +1,72 @@
-<h1 align="center">Hi there, I'm Wanderson Teixeira Sousa 👋</h1>
-
 <p align="center">
-  <a href="https://github.com/eidersin/github-readme-stats">
-    <img height=180 align="center" src="https://github-readme-stats.vercel.app/api?username=eidersin&theme=radical&show_icons=true&count_private=true" />
-  </a>
-  <a href="https://github.com/eidersin/github-readme-stats">
-    <img height=180 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=eidersin&layout=compact&langs_count=8&card_width=320&theme=radical" />
-  </a>
+  <img src="./assets/banner.svg" width="100%" alt="Wanderson Sousa: IA generativa em produção, do prompt ao deploy. Agentes, RAG, MCP, LLMOps e FinOps de IA.">
 </p>
 
-
-### 🚀 Tech Stack
-
----
-
-#### 🛠️ Sistemas Operacionais
 <p align="center">
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/windows8/windows8-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg">ㅤ
-</p><br>
-
----
-  
-#### 🛠️ Ferramentas
-
-<p align="center">
-  <img align="center" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">ㅤ
-  <img align="center" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">ㅤ
-  <img align="center" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original-wordmark.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/insomnia/insomnia-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/pfsense/pfsense-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/prometheus/prometheus-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/grafana/grafana-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/swagger/swagger-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/devicons/devicon/blob/master/icons/anaconda/anaconda-original.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/zabbix/zabbix/blob/master/sass/img/zabbix-logo.svg">ㅤ
-  <img align="center" width="40" src="https://github.com/proxmox/proxmox-backup/blob/master/www/images/logo-128.png">ㅤ
-  <img align="center" width="40" src="https://github.com/microsoft/PowerBI-Icons/blob/main/SVG/Power-BI.svg">ㅤ
+  <a href="https://www.linkedin.com/in/dersonts">LinkedIn</a> ·
+  <a href="https://eidersin-github-io.vercel.app/">Currículo</a> ·
+  <a href="mailto:dersonts@gmail.com">dersonts@gmail.com</a>
 </p>
 
----
+Sou **AI Specialist** e construo IA generativa em produção. Hoje trabalho numa plataforma multiagente e
+multi-tenant no Azure: agentes que conversam entre si, consultam documentos e executam ações com aprovação humana.
+Cuido do caminho inteiro, do prompt ao deploy, e cada vez mais do que vem depois: medir custo, qualidade e risco de
+cada chamada de modelo.
 
-#### 📚 Bibliotecas
+### 🔭 O que faço hoje
 
-<p align="center">
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-plain.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/opencv/opencv-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/scikitlearn/scikitlearn-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/tensorflow/tensorflow-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/selenium/selenium-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/keras/keras-original.svg">ㅤ
-</p><br>
+- **Agentes e orquestração:** orquestrador multiagente sobre o protocolo A2A, agentes especializados, servidores MCP e
+  fluxos com aprovação humana (*human-in-the-loop*).
+- **RAG:** indexação e busca de documentos com Azure AI Search.
+- **LLMOps e FinOps de IA:** rastreio de chamadas com Langfuse, custo por token e por inferência, atribuição de gasto e
+  governança.
+- **Plataforma:** APIs em FastAPI, front em React com Vite, infraestrutura em Terraform e CI/CD no GitHub Actions, num
+  monorepo.
+- **Engenharia com agentes de IA:** revisor automático de pull requests e um kit de skills e fluxos que o time usa com
+  agentes de código.
 
----
+### 🧰 Stack
 
-#### 🧑‍💻 Linguagens
-
-<p align="center">
-  <img align="left" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">ㅤ
-  <img align="left" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">ㅤ
-  <img align="left" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">ㅤ
-  <img align="left" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">ㅤ
-  <img align="left" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">ㅤ
-  <img align="left" width="50" src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg">ㅤ
-  <img align="left" width="50" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg">ㅤ
-  <img align="left" width="40" src="https://github.com/devicons/devicon/blob/master/icons/oracle/oracle-original.svg">ㅤ
-</p><br>
-
-
-
----
-### 🛠️ Ferramentas e Tecnologias Aprendidas
-
-- **Linguagens:** HTML5, CSS3, JavaScript, Python, Java, PHP, SQL (MySQL, PostgreSQL, Oracle)
-- **Frameworks e Ferramentas:** Docker, Apache Airflow, Jenkins, Git, Zabbix, Grafana, Prometheus, Proxmox, Linux, Power BI, LangFlow, CrewIA
-- **Bibliotecas:** NumPy, Pandas, OpenCV, Scikit-Learn, TensorFlow, Keras, Selenium, PyAutoGUI, Swagger, Anaconda
-- **Outras:** Segurança da Informação, Redes, SFTP, FTP, ETL, Integração com APIs, Automação com Selenium
-
----
-
-### 🌐 Conecte-se Comigo
-
-<p align="center">
-  <a href="mailto:dersonts@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://www.linkedin.com/in/dersonts" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>
-<a href="https://eidersin-github-io.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/-Curr%C3%ADculo-%23333333?style=for-the-badge&logo=pdf&logoColor=white" target="_blank">
-</a>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,react,vite,nodejs,redis&theme=dark" alt="Python, FastAPI, TypeScript, React, Vite, Node.js, Redis">
+  <br>
+  <img src="https://skillicons.dev/icons?i=azure,terraform,docker,githubactions,linux,bash,git&theme=dark" alt="Azure, Terraform, Docker, GitHub Actions, Linux, Bash, Git">
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-30363d?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/LangChain-30363d?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/MCP-30363d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/A2A-30363d?style=flat-square" alt="Protocolo A2A">
+  <img src="https://img.shields.io/badge/Langfuse-30363d?style=flat-square" alt="Langfuse">
+  <img src="https://img.shields.io/badge/Azure_AI_Search-30363d?style=flat-square" alt="Azure AI Search">
+  <img src="https://img.shields.io/badge/Claude_Code-30363d?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
+</p>
+
+### 📈 Atividade
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eidersin/eidersin/output/streak-dark.svg">
+    <img src="https://raw.githubusercontent.com/eidersin/eidersin/output/streak.svg" alt="Total de contribuições, sequência atual e maior sequência">
+  </picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eidersin/eidersin/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/eidersin/eidersin/output/snake.svg" alt="Animação de uma cobra percorrendo o gráfico de contribuições">
+</picture>
+
+<sub>Quase todo o meu código vive em repositórios privados. O gráfico mostra quantas contribuições faço por dia, sem os
+detalhes.</sub>
+
+<details>
+<summary><b>🗂️ Bagagem:</b> infra, monitoramento, dados e automação</summary>
+<br>
+
+- **Infra e redes:** Linux, Proxmox, pfSense, Nginx, Zabbix, Prometheus, Grafana e segurança da informação.
+- **Dados e ML:** Pandas, NumPy, scikit-learn, TensorFlow, Keras, OpenCV, Apache Airflow e Power BI.
+- **Automação e integração:** Selenium, PyAutoGUI, APIs REST, ETL e SFTP.
+- **Linguagens:** Python, Java, PHP, JavaScript e SQL (MySQL, PostgreSQL, Oracle).
+
+</details>

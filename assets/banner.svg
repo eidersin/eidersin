@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Wanderson Sousa</title>
+  <desc id="desc">IA generativa em produção: agentes, RAG, MCP, LLMOps e FinOps de IA.</desc>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0d1a2e"/>
+      <stop offset="1" stop-color="#0b2a55"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#c9d1d9" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="cantos"><rect width="1280" height="320" rx="18"/></clipPath>
+    <style>
+      .nome   { font: 700 68px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; letter-spacing: -0.5px; }
+      .linha  { font: 500 27px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #c9d1d9; }
+      .mono   { font: 500 18px ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; fill: #58a6ff; letter-spacing: 0.4px; }
+      .prompt { font: 500 15px ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; fill: #7d8590; letter-spacing: 1.5px; }
+      .rotulo { font: 600 13px ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; fill: #c9d1d9; text-anchor: middle; }
+      .aresta { stroke: #388bfd; stroke-opacity: 0.35; stroke-width: 1.5; fill: none; }
+      .fluxo  { stroke: #79c0ff; stroke-width: 2; fill: none; stroke-dasharray: 6 110; stroke-linecap: round; animation: fluxo 3.2s linear infinite; }
+      .f2 { animation-delay: -0.8s; } .f3 { animation-delay: -1.6s; } .f4 { animation-delay: -2.4s; }
+      .no     { fill: #0d1117; stroke: #388bfd; stroke-width: 1.5; }
+      .centro { fill: #0d1117; stroke: #58a6ff; stroke-width: 2.5; }
+      .pulso  { fill: url(#brilho); transform-origin: 1010px 160px; animation: pulso 3.2s ease-in-out infinite; }
+      @keyframes fluxo { to { stroke-dashoffset: -116; } }
+      @keyframes pulso { 0%, 100% { opacity: 0.55; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.06); } }
+      @media (prefers-reduced-motion: reduce) { .fluxo, .pulso { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cantos)">
+    <rect width="1280" height="320" fill="url(#fundo)"/>
+    <rect width="1280" height="320" fill="url(#pontos)"/>
+
+    <!-- texto -->
+    <text x="72" y="92" class="prompt">~/eidersin $ whoami</text>
+    <text x="72" y="164" class="nome">Wanderson Sousa</text>
+    <text x="72" y="212" class="linha">IA generativa em produção, do prompt ao deploy</text>
+    <text x="72" y="256" class="mono">agentes · RAG · MCP · LLMOps · FinOps de IA</text>
+
+    <!-- orquestrador e agentes -->
+    <circle cx="1010" cy="160" r="92" class="pulso"/>
+    <path class="aresta" d="M1010 160 L880 80"/>
+    <path class="aresta" d="M1010 160 L1140 80"/>
+    <path class="aresta" d="M1010 160 L880 240"/>
+    <path class="aresta" d="M1010 160 L1140 240"/>
+    <path class="fluxo"    d="M1010 160 L880 80"/>
+    <path class="fluxo f2" d="M1010 160 L1140 80"/>
+    <path class="fluxo f3" d="M1010 160 L1140 240"/>
+    <path class="fluxo f4" d="M1010 160 L880 240"/>
+
+    <circle cx="1010" cy="160" r="30" class="centro"/>
+    <circle cx="1010" cy="160" r="9" fill="#58a6ff"/>
+
+    <circle cx="880"  cy="80"  r="26" class="no"/><text x="880"  y="85"  class="rotulo">RAG</text>
+    <circle cx="1140" cy="80"  r="26" class="no"/><text x="1140" y="85"  class="rotulo">MCP</text>
+    <circle cx="880"  cy="240" r="26" class="no"/><text x="880"  y="245" class="rotulo">A2A</text>
+    <circle cx="1140" cy="240" r="26" class="no"/><text x="1140" y="245" class="rotulo">$/tok</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+# Gera os cartões dinâmicos do perfil (sequência de contribuições e a cobra do gráfico)
+# e publica na branch `output`, que o README lê. Assim o perfil não depende das
+# instâncias públicas desses serviços, que caem por limite de requisições.
+name: Cartões do perfil
+
+on:
+  schedule:
+    - cron: "0 9 * * *" # todo dia, 06:00 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/perfil.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cartoes-perfil
+  cancel-in-progress: true
+
+jobs:
+  cartoes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Cobra do gráfico de contribuições
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#1f6feb
+            dist/snake-dark.svg?palette=github-dark&color_snake=#58a6ff
+
+      - name: Sequência (tema claro)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=github-light&hide_border=true&locale=pt_BR&disable_animations=true
+          path: dist/streak.svg
+
+      - name: Sequência (tema escuro)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=github-dark-blue&hide_border=true&locale=pt_BR&disable_animations=true
+          path: dist/streak-dark.svg
+
+      - name: Publica na branch output
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+          commit_message: "chore: atualiza cartões do perfil"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
