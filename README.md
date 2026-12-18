@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Wanderson Sousa: IA generativa em produção, do prompt ao deploy. Agentes, RAG, MCP, LLMOps e FinOps de IA.">
+  <img src="./assets/banner.svg" width="100%" alt="Wanderson Teixeira: IA generativa em produção, do prompt ao deploy. Agentes, RAG, MCP, LLMOps e FinOps de IA.">
 </p>
 
 <p align="center">

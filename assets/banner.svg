@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="titulo desc">
-  <title id="titulo">Wanderson Sousa</title>
+  <title id="titulo">Wanderson Teixeira</title>
   <desc id="desc">IA generativa em produção: agentes, RAG, MCP, LLMOps e FinOps de IA.</desc>
   <defs>
     <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
@@ -39,7 +39,7 @@
 
     <!-- texto -->
     <text x="72" y="92" class="prompt">~/eidersin $ whoami</text>
-    <text x="72" y="164" class="nome">Wanderson Sousa</text>
+    <text x="72" y="164" class="nome">Wanderson Teixeira</text>
     <text x="72" y="212" class="linha">IA generativa em produção, do prompt ao deploy</text>
     <text x="72" y="256" class="mono">agentes · RAG · MCP · LLMOps · FinOps de IA</text>
 
