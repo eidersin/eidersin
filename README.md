@@ -8,8 +8,8 @@
   <a href="mailto:dersonts@gmail.com">dersonts@gmail.com</a>
 </p>
 
-Sou **AI Specialist** e construo IA generativa em produção. Hoje trabalho numa plataforma multiagente e
-multi-tenant no Azure: agentes que conversam entre si, consultam documentos e executam ações com aprovação humana.
+Sou **AI Specialist** e construo IA generativa em produção. Hoje trabalho na **LG lugar de gente**, numa
+plataforma multiagente e multi-tenant no Azure: agentes que conversam entre si, consultam documentos e executam ações com aprovação humana.
 Cuido do caminho inteiro, do prompt ao deploy, e cada vez mais do que vem depois: medir custo, qualidade e risco de
 cada chamada de modelo.
 
